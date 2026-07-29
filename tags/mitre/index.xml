@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mitre on CyberVault Security Intelligence</title><link>https://cybervault-intel.netlify.app/tags/mitre/</link><description>Recent content in Mitre on CyberVault Security Intelligence</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 27 Jul 2026 16:20:30 +0530</lastBuildDate><atom:link href="https://cybervault-intel.netlify.app/tags/mitre/index.xml" rel="self" type="application/rss+xml"/><item><title>Broken Access Control</title><link>https://cybervault-intel.netlify.app/concepts/broken-access-control/</link><pubDate>Mon, 27 Jul 2026 16:20:30 +0530</pubDate><guid>https://cybervault-intel.netlify.app/concepts/broken-access-control/</guid><description>Broken Access Control Aliases: IDOR, CWE-284
+MITRE ATT&amp;amp;CK ID: T1210
+OWASP Top 10 Rank: 1
+Description Restrictions on what authenticated users are allowed to do are not properly enforced.
+How It Works Attackers bypass access control checks by modifying the URL, internal application state, or the HTML page, or by using an API attack tool to exploit endpoints that lack proper authorization.
+Detection Methods Penetration testing and rigorous authorization logic review.</description></item><item><title>Cross-Site Scripting</title><link>https://cybervault-intel.netlify.app/concepts/cross-site-scripting/</link><pubDate>Mon, 27 Jul 2026 16:20:30 +0530</pubDate><guid>https://cybervault-intel.netlify.app/concepts/cross-site-scripting/</guid><description>Cross-Site Scripting Aliases: XSS, CWE-79
+MITRE ATT&amp;amp;CK ID: T1189
+OWASP Top 10 Rank: 3
+Description XSS attacks occur when an application includes untrusted data in a web page without proper validation or escaping.
+How It Works Attackers inject malicious client-side scripts into web pages viewed by other users. When the victim&amp;rsquo;s browser executes the script, it can steal session cookies or manipulate the DOM.
+Detection Methods Automated scanning, manual code review, and Content Security Policy (CSP) violation reports.</description></item><item><title>Server-Side Request Forgery</title><link>https://cybervault-intel.netlify.app/concepts/ssrf/</link><pubDate>Mon, 27 Jul 2026 16:20:30 +0530</pubDate><guid>https://cybervault-intel.netlify.app/concepts/ssrf/</guid><description>Server-Side Request Forgery Aliases: SSRF, CWE-918
+MITRE ATT&amp;amp;CK ID: T1566
+OWASP Top 10 Rank: 10
+Description SSRF occurs when a web application fetches a remote resource without validating the user-supplied URL.
+How It Works An attacker supplies a URL pointing to internal services (e.g., AWS metadata endpoint 169.254.169.254 or localhost). The server makes the request and returns the sensitive data back to the attacker.
+Detection Methods Monitoring outbound network requests and analyzing application logs for abnormal URL requests.</description></item><item><title>SQL Injection</title><link>https://cybervault-intel.netlify.app/concepts/sql-injection/</link><pubDate>Mon, 27 Jul 2026 16:20:30 +0530</pubDate><guid>https://cybervault-intel.netlify.app/concepts/sql-injection/</guid><description>SQL Injection Aliases: SQLi, CWE-89
+MITRE ATT&amp;amp;CK ID: T1190
+OWASP Top 10 Rank: 3
+Description Injection flaws occur when untrusted data is sent to an interpreter as part of a command or query.
+How It Works An attacker manipulates a SQL query by injecting malicious SQL statements. For example, bypassing login forms by entering ' OR 1=1--.
+Detection Methods Static Application Security Testing (SAST), Dynamic Application Security Testing (DAST), WAF rules.</description></item><item><title>CVE-2008-4704</title><link>https://cybervault-intel.netlify.app/cve/cve-2008-4704/</link><pubDate>Thu, 23 Oct 2008 22:47:14 +0530</pubDate><guid>https://cybervault-intel.netlify.app/cve/cve-2008-4704/</guid><description>CVE-2008-4704 Severity: | CVSS Score: 10.0 Vendor: mitre | Product: sezhoo Weakness: CWE-94
+Description PHP remote file inclusion vulnerability in SezHooTabsAndActions.php in SezHoo 0.1 allows remote attackers to execute arbitrary PHP code via a URL in the IP parameter.
+References NVD Entry CVE Details</description></item></channel></rss>
